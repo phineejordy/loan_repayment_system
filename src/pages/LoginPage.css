@@ -1,0 +1,259 @@
+.salcra-login-page {
+  min-height: 100vh;
+  min-height: 100svh;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 22px;
+  background: #d9d9d9;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.salcra-login-panel {
+  width: 100%;
+  max-width: 390px;
+  min-height: min(760px, calc(100svh - 44px));
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding: 34px 30px 40px;
+  border-radius: 3px;
+  background: #c8e8d8;
+  color: #17251e;
+}
+
+.salcra-login-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.salcra-logo-frame {
+  width: 76px;
+  height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+  padding: 7px;
+  box-sizing: border-box;
+  border-radius: 15px;
+  background: #f8fffb;
+  box-shadow: 0 3px 12px rgba(31, 105, 65, 0.12);
+}
+
+.salcra-logo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 9px;
+}
+
+.salcra-login-title {
+  margin: 0;
+  color: #173d2a;
+  font-size: 23px;
+  line-height: 1.25;
+  letter-spacing: 0;
+  font-weight: 700;
+}
+
+.salcra-login-intro {
+  margin: 15px 0 0;
+  color: #263c31;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.salcra-login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+}
+
+.salcra-field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.salcra-field label {
+  color: #1b2e24;
+  font-size: 12px;
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+.salcra-field input {
+  width: 100%;
+  height: 43px;
+  box-sizing: border-box;
+  padding: 0 13px;
+  border: 1px solid rgba(47, 105, 72, 0.12);
+  border-radius: 9px;
+  outline: none;
+  background: #fff;
+  color: #202820;
+  font: inherit;
+  font-size: 13px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+.salcra-field input::placeholder {
+  color: #a5ada7;
+}
+
+.salcra-field input:focus {
+  border-color: #168d32;
+  box-shadow: 0 0 0 2px rgba(22, 141, 50, 0.12);
+}
+
+.salcra-password-wrap {
+  position: relative;
+}
+
+.salcra-password-wrap input {
+  padding-right: 55px;
+}
+
+.salcra-password-toggle {
+  position: absolute;
+  top: 50%;
+  right: 11px;
+  transform: translateY(-50%);
+  padding: 4px;
+  border: 0;
+  background: transparent;
+  color: #68756c;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.salcra-login-options {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: -5px;
+}
+
+.salcra-remember-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #23392b;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.salcra-remember-label input {
+  width: 14px;
+  height: 14px;
+  margin: 0;
+  accent-color: #168d32;
+}
+
+.salcra-forgot-link {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #1648b5;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.salcra-forgot-link:hover {
+  text-decoration: underline;
+}
+
+.salcra-login-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: -1px;
+}
+
+.salcra-primary-button {
+  width: 100%;
+  min-height: 46px;
+  padding: 11px 16px;
+  border: 1px solid #168b27;
+  border-radius: 10px;
+  background: linear-gradient(180deg, #19b52b 0%, #078b1b 100%);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 2px 4px rgba(0, 85, 20, 0.22);
+  transition: filter 120ms ease, transform 120ms ease;
+}
+
+.salcra-primary-button:hover:not(:disabled) {
+  filter: brightness(1.05);
+}
+
+.salcra-primary-button:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.salcra-primary-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.salcra-login-message {
+  margin: 0 0 14px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+.salcra-login-message.error {
+  border: 1px solid #efb3b3;
+  background: #fff1f1;
+  color: #a51e1e;
+}
+
+.salcra-login-message.info {
+  border: 1px solid #b5d7c0;
+  background: #effaf2;
+  color: #245c35;
+}
+
+@media (max-width: 480px) {
+  .salcra-login-page {
+    padding: 0;
+    background: #c8e8d8;
+  }
+
+  .salcra-login-panel {
+    max-width: none;
+    min-height: 100svh;
+    padding: 30px 22px 38px;
+  }
+}
+
+@media (max-height: 650px) and (min-width: 481px) {
+  .salcra-login-panel {
+    min-height: auto;
+    padding-top: 22px;
+    padding-bottom: 24px;
+  }
+
+  .salcra-login-header {
+    margin-bottom: 18px;
+  }
+
+  .salcra-logo-frame {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 12px;
+  }
+}

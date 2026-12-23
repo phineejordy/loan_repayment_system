@@ -1,0 +1,62 @@
+.btn-modern {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 15px;
+  border-radius: 10px;
+  font-family: "Inter", sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: all 0.18s ease;
+  text-decoration: none;
+}
+
+.btn-modern:active {
+  transform: scale(0.98);
+}
+
+.btn-primary-emerald {
+  background: #1b4332;
+  color: #ffffff;
+  border-color: #1b4332;
+  box-shadow: 0 2px 6px rgba(27, 67, 50, 0.2);
+}
+
+.btn-primary-emerald:hover {
+  background: #2b9348;
+  border-color: #2b9348;
+}
+
+.btn-soft {
+  background: #f0fdf4;
+  color: #1b4332;
+  border-color: #a3cfbb;
+}
+
+.btn-soft:hover {
+  background: #dcfce7;
+}
+
+.btn-share-link {
+  background: #ecfeff;
+  color: #0e7490;
+  border-color: #a5f3fc;
+}
+
+.btn-share-link:hover {
+  background: #cffafe;
+}
+
+.btn-soft-danger {
+  background: #fef2f2;
+  color: #b91c1c;
+  border-color: #fecaca;
+}
+
+.btn-soft-danger:hover {
+  background: #fee2e2;
+}
+

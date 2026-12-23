@@ -1,0 +1,25 @@
+{
+  "name": "SALCRA Monitoring & Loan Repayment System",
+  "short_name": "SALCRA Loan",
+  "description": "Annual project funding and loan repayment monitoring prototype.",
+  "start_url": "/dashboard",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#e9f5ee",
+  "theme_color": "#16a34a",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
